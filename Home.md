@@ -4,3 +4,4 @@ Welcome to the BedwarsHUD wiki!
 * [Setting up]()
 * [Elements - Explained]()
 * [Mod support (bug reports, suggestions, etc.)]()
+* [FAQ]()
